@@ -11,3 +11,7 @@
 ## v0.9.2
 - Responsive design
 - Fonts optimization with font spider plus
+
+## v0.9.3
+- Click to copy hex
+- Optimize scroll animate 
